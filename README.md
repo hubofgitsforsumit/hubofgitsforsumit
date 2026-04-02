@@ -1,52 +1,98 @@
-👋 Sumit Sagar
+# 👋 Hi, I'm Sumit Sagar
 
-🚀 Data Analytics Enthusiast | Focused on Real-World Impact
-🎓 Aspiring Data Analyst (2027 Graduate)
-🔍 Focus: Data Analytics, Public Policy, Socio-Economic Insights
+🚀 Data Analytics Enthusiast | Focused on Real-World Impact  
+🎓 Aspiring Data Analyst (2027 Graduate)  
+🔍 Focus: Data Analytics, Public Policy, Socio-Economic Insights  
 
-👨‍💻 About Me
+---
 
-I am a project-driven data analytics student passionate about solving real-world problems using data. I specialize in working with structured datasets, extracting meaningful insights, and building interactive dashboards that support data-driven decision-making.
+## 👨‍💻 About Me
 
-My core interest lies in applying data analytics to public policy, employment, and socio-economic development, with the goal of contributing to impactful organizations like NITI Aayog.
+I am a project-driven data analytics student passionate about solving real-world problems using data. I specialize in working with structured datasets, extracting meaningful insights, and building interactive dashboards for **data-driven decision-making**.
 
-💡 Skills: Python, SQL, Power BI, Excel
-📊 Libraries: Pandas, NumPy, Matplotlib, Seaborn
-📈 Core Areas: Data Cleaning, EDA, Visualization, Dashboarding
-📚 Knowledge: Statistics, Machine Learning (Basics)
-🚀 Featured Projects
-📊 Rural Development Analytics Dashboard & Policy Insights
+I am particularly interested in applying data analytics to **public policy, employment, and socio-economic development**, aiming to contribute to impactful organizations like NITI Aayog.
 
-End-to-end data analytics project focused on evaluating rural development and employment schemes:
+---
 
-Analyzed multi-source government datasets to study employment, infrastructure, and development indicators
-Performed EDA and correlation analysis to uncover relationships between funding and outcomes
-Conducted state-wise comparative analysis to identify regional disparities
-Built interactive dashboards using Power BI for monitoring performance across states
-Generated data-driven policy recommendations for improving efficiency and resource allocation
-🤖 AI-Based Government Scheme Recommendation System
+## 🛠️ Skills & Tools
 
-A data-driven solution to improve accessibility of welfare schemes:
+**Languages:** Python, SQL  
+**Libraries:** Pandas, NumPy, Matplotlib, Seaborn  
+**Visualization:** Power BI, Excel  
+**Core Skills:** Data Cleaning, EDA, Dashboarding, Data Visualization  
+**Knowledge:** Statistics, Machine Learning (Basics)  
 
-Designed a system to recommend relevant government schemes based on user socio-economic profiles
-Applied rule-based logic and basic machine learning techniques for personalized recommendations
-Built a simple and interactive interface using Streamlit
-Identified gaps in scheme awareness and accessibility using data analysis
-Proposed solutions for better inclusion and last-mile delivery of schemes
-🧠 What I’m Building
-Data analytics projects aligned with policy and governance domains
-Interactive dashboards for decision-making and impact analysis
-Real-world datasets focused on employment, economy, and rural development
-🛠️ Tools & Technologies
-Languages: Python, SQL
-Data Analysis: Pandas, NumPy, EDA
-Visualization: Matplotlib, Seaborn, Power BI
-Tools: Excel, Git
-🎯 Career Goal
+---
 
-To leverage data analytics for solving large-scale real-world problems and contribute to evidence-based policy making, especially in organizations like NITI Aayog.
+## 🚀 Featured Projects
 
-🔗 Let’s Connect
-💼 LinkedIn: (Add your link here)
-💻 GitHub: (Add your link here)
-📫 Open to collaboration on data analytics and public policy projects
+### 📊 Rural Development Analytics Dashboard & Policy Insights
+
+🔹 End-to-end data analytics project analyzing rural development and employment indicators  
+
+**Key Work:**
+- Analyzed multi-source government datasets (employment, infrastructure, development)
+- Performed Exploratory Data Analysis (EDA) and correlation analysis
+- Conducted state-wise comparison to identify regional disparities
+- Built interactive dashboards using Power BI
+- Generated data-driven policy recommendations  
+
+**Impact:**
+- Identified inefficiencies in fund utilization  
+- Highlighted underdeveloped regions  
+- Supported evidence-based decision-making  
+
+---
+
+### 🤖 AI-Based Government Scheme Recommendation System
+
+🔹 Intelligent system to improve accessibility of government schemes  
+
+**Key Work:**
+- Designed recommendation logic based on socio-economic profiles  
+- Applied rule-based + basic ML techniques  
+- Built interactive UI using Streamlit  
+- Analyzed inclusion gaps in scheme accessibility  
+
+**Impact:**
+- Improved awareness of relevant schemes  
+- Supported digital inclusion initiatives  
+- Enhanced last-mile delivery of welfare programs  
+
+---
+
+## 🧠 What I’m Currently Building
+
+- Data analytics projects aligned with **policy and governance domains**  
+- Interactive dashboards for **decision-making support**  
+- Real-world datasets focused on **employment, economy, and rural development**  
+
+---
+
+## 🎯 Career Goal
+
+To leverage data analytics for solving large-scale real-world problems and contribute to **evidence-based policy making**.
+
+---
+
+---
+
+## 📊 Tools I Use
+
+- Python (Pandas, NumPy)
+- Power BI
+- SQL
+- Excel
+- Git & GitHub
+
+---
+
+## 🔗 Connect With Me
+
+💼 LinkedIn: *Add your link*  
+💻 GitHub: *Add your link*  
+📫 Open to internships and collaborations in data analytics & public policy  
+
+---
+
+⭐ *If you find my work interesting, feel free to star the repository!*
